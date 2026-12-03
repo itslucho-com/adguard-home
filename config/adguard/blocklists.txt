@@ -1,0 +1,11 @@
+# Filters -> DNS blocklists -> Add blocklist -> Add a custom list
+# AdGuard DNS filter stays on (it comes enabled).
+# HaGeZi: https://github.com/hagezi/dns-blocklists
+
+# Multi PRO: ads, trackers, telemetry
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt
+
+# Threat Intelligence Feeds (mini): malware, phishing, scams
+# The full TIF needs >= 2 GB of RAM and medium >= 1 GB (HaGeZi README); this container has 512 MB.
+https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt
+# With 1 GB:  https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.medium.txt

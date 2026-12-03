@@ -1,0 +1,4 @@
+# Settings -> DNS settings -> Upstream DNS servers
+# Quad9 with malware blocking + DNSSEC, encrypted (DNS-over-HTTPS and DNS-over-TLS)
+https://dns.quad9.net/dns-query
+tls://dns.quad9.net

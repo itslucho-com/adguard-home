@@ -1,0 +1,10 @@
+# Never commit certificates or keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+# AdGuard Home config: it stores your password hash
+AdGuardHome.yaml
+# macOS
+.DS_Store

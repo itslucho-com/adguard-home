@@ -1,0 +1,6 @@
+# Settings -> DNS settings -> Bootstrap DNS servers
+# Plain addresses used only to find dns.quad9.net. Drop the IPv6 ones if your network has no IPv6.
+9.9.9.9
+149.112.112.112
+2620:fe::fe
+2620:fe::9

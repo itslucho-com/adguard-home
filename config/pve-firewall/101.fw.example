@@ -1,0 +1,14 @@
+# /etc/pve/firewall/101.fw  (container 101) - written by the web UI; shown as an example
+# Rules with no source/destination apply to IPv4 and IPv6.
+# No rule for 3000: the setup wizard goes through an SSH tunnel.
+[OPTIONS]
+enable: 1
+policy_in: DROP
+ndp: 1
+
+[RULES]
+IN ACCEPT -p tcp -dport 25953 -log nolog # SSH (example port)
+IN ACCEPT -p tcp -dport 53 -log nolog # DNS over TCP (home network only)
+IN ACCEPT -p udp -dport 53 -log nolog # DNS over UDP (home network only)
+IN ACCEPT -p tcp -dport 80 -log nolog # AdGuard web (redirects to HTTPS)
+IN ACCEPT -p tcp -dport 443 -log nolog # AdGuard web (HTTPS)
