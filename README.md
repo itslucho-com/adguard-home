@@ -2,8 +2,8 @@
 
 AdGuard Home in a Proxmox VE 9 container (LXC): network-wide ad and tracker blocking for every device at home, encrypted Quad9 upstream over IPv4 and IPv6, HaGeZi blocklists, local DNS rewrites, HTTPS with a wildcard certificate and blocked services. **Homelab From Scratch #4.**
 
-- 🎬 Video: coming soon (YouTube, in Spanish with an English audio track)
-- 📖 Written guide: coming soon (itslucho.com)
+- 🎬 Video: https://www.youtube.com/watch?v=iD0Y8N2F8N0 (YouTube, in Spanish with an English audio track)
+- 📖 Written guide: https://www.itslucho.com/writing/adguard-home-on-proxmox/ (English) · https://www.itslucho.com/es/writing/adguard-home-en-proxmox/ (Spanish)
 
 ## The series
 
